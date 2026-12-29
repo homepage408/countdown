@@ -2,6 +2,8 @@
 
 Halaman hitung mundur ke tahun baru, lengkap dengan kembang api di atas atap kampung tepat tengah malam. Semuanya ada di satu file `index.html`: tanpa library, tanpa proses build, dan bisa dibuka tanpa internet.
 
+**Buka di sini: <https://homepage408.github.io/countdown/>**
+
 ## Fitur
 
 - Angka hitung mundur digambar seperti goresan kembang api tangan.
@@ -26,7 +28,7 @@ xdg-open index.html   # Linux; di macOS pakai `open`, di Windows klik dua kali f
 
 ## Melihat kembang api sekarang
 
-Tambahkan `?tes` di akhir alamat, misalnya `index.html?tes`. Hitungan akan mulai dari 14 detik sebelum tengah malam. `?test`, `#tes`, dan `#test` juga bisa.
+Tambahkan `?tes` di akhir alamat, misalnya <https://homepage408.github.io/countdown/?tes> atau `index.html?tes`. Hitungan akan mulai dari 14 detik sebelum tengah malam. `?test`, `#tes`, dan `#test` juga bisa.
 
 ## Mengganti teks
 
